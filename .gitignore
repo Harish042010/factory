@@ -1,0 +1,21 @@
+# Local secrets
+.env
+*.env
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+build/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local tooling and logs
+.vscode/
+*.log
